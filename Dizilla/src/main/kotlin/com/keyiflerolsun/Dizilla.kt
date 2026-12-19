@@ -39,7 +39,7 @@ import java.util.Calendar
 
 
 class Dizilla : MainAPI() {
-    override var mainUrl = "https://dizilla.club"
+    override var mainUrl = "https://dizilla.la"
     override var name = "Dizilla"
     override val hasMainPage = true
     override var lang = "tr"
